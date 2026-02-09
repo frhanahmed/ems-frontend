@@ -34,11 +34,14 @@ https://github.com/frhanahmed/ems-backend.git
 
 ## 🏗 Architecture
 
+```
 React Frontend (Vercel)
-   ↓ HTTPS
+        ↓ HTTPS
 Spring Boot REST API (Render)
-   ↓
+        ↓
 MySQL Database (Railway)
+```
+
 
 
 ---
